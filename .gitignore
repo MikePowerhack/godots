@@ -1,34 +1,32 @@
-# Godot 4+ specific ignores
+```
+# Build artifacts
+*.import
+*.bin
+*.res
+*.scn
+*.tres
+*.tscn
+*.gdns
+*.gdnlib
+*.so
+*.dll
+*.dylib
+
+# Exported game files
+export_presets.cfg
+
+# Godot-specific
 .godot/
+*.godot
+*.gml
 
-# Godot-specific ignores
-.import/
-export.cfg
+# Dependencies
+addons/
 
-# Imported translations (automatically generated from CSV files)
-*.translation
+# Logs
+*.log
 
-# Mono-specific ignores
-.mono/
-data_*/
-mono_crash.*.json
-
-.idea/
-.plugged/
-
-trash/
-
-addons/gd-plug-ui
-addons/expand-region
-addons/find-everywhere
-addons/previous-tab
-addons/script-tabs
-addons/gdUnit4
-addons/gdUnit
-addons/.gdunit_update
-
-# Mac files
-.DS_Store
-
-/override.cfg
-/reports/*
+# Temporary files
+*.tmp
+*.temp
+```
