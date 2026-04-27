@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://gameplay123"]
+
+[ext_resource type="Script" path="res://scripts/GameplayManager.gd" id="1_gameplay"]
+[sub_resource type="AudioStream" id="AudioStream_default"]
+
+[node name="GameplayManager" type="Node2D"]
+script = ExtResource("1_gameplay")
+
+[node name="LanesContainer" type="Node2D" parent="."]
+
+[node name="HUD" type="CanvasLayer" parent="." instance=ExtResource("1_hud")]

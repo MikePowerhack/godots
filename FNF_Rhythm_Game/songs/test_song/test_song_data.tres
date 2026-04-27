@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://songdata123"]
+
+[ext_resource type="AudioStreamWAV" path="res://songs/test_song/music.wav" id="1_music"]
+
+[resource]
+script = ExtResource("res://scripts/SongData.gd")
+song_name = "Test Song"
+song_artist = "Demo Artist"
+song_bpm = 120.0
+music_file = ExtResource("1_music")
+scroll_speed = 4.0
+hit_window_early = 0.12
+hit_window_late = 0.18
+health_per_note = 1.5
+health_drain_per_miss = 3.0
+note_chart = [Vector2i(4, 0), Vector2i(4, 1), Vector2i(4, 2), Vector2i(4, 3), Vector2i(5, 0), Vector2i(5, 1), Vector2i(5, 2), Vector2i(5, 3), Vector2i(6, 0), Vector2i(6, 2), Vector2i(6, 1), Vector2i(6, 3), Vector2i(7, 0), Vector2i(7, 1), Vector2i(7, 2), Vector2i(7, 3), Vector2i(8, 0), Vector2i(8, 3), Vector2i(9, 1), Vector2i(9, 2), Vector2i(10, 0), Vector2i(10, 1), Vector2i(10, 2), Vector2i(10, 3), Vector2i(11, 0), Vector2i(11, 3), Vector2i(12, 1), Vector2i(12, 2), Vector2i(13, 0), Vector2i(13, 1), Vector2i(13, 2), Vector2i(13, 3), Vector2i(14, 0), Vector2i(14, 2), Vector2i(14, 1), Vector2i(14, 3), Vector2i(15, 0), Vector2i(15, 1), Vector2i(15, 2), Vector2i(15, 3), Vector2i(16, 0), Vector2i(16, 1), Vector2i(16, 2), Vector2i(16, 3), Vector2i(17, 0), Vector2i(17, 3), Vector2i(18, 1), Vector2i(18, 2), Vector2i(19, 0), Vector2i(19, 1), Vector2i(19, 2), Vector2i(19, 3), Vector2i(20, 0), Vector2i(20, 1), Vector2i(20, 2), Vector2i(20, 3), Vector2i(21, 0), Vector2i(21, 1), Vector2i(21, 2), Vector2i(21, 3), Vector2i(22, 0), Vector2i(22, 3), Vector2i(23, 1), Vector2i(23, 2), Vector2i(24, 0), Vector2i(24, 1), Vector2i(24, 2), Vector2i(24, 3)]
